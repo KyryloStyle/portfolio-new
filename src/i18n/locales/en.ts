@@ -77,6 +77,11 @@ const en: MessageSchema = {
         description:
           'Password strength checker and secure generator with entropy analysis, crack-time estimation, and real-time security audit.',
       },
+      aiCommitGenerator: {
+        title: 'AI Commit Generator',
+        description:
+          'AI-powered commit message generator built with React, TypeScript, and Claude Haiku. Paste a git diff and instantly get a conventional, emoji, or short-style commit message.',
+      },
     },
   },
   contact: {

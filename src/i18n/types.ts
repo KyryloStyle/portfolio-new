@@ -50,6 +50,7 @@ export interface MessageSchema {
       bankaFunka: { title: string; description: string }
       wrongTranslator: { title: string; description: string }
       passwodino: { title: string; description: string }
+      aiCommitGenerator: { title: string; description: string }
     }
   }
   contact: {

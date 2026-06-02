@@ -77,6 +77,11 @@ const de: MessageSchema = {
         description:
           'Passwort-Stärkeprüfer und sicherer Generator mit Entropieanalyse, Crack-Zeit-Schätzung und Echtzeit-Sicherheitsaudit.',
       },
+      aiCommitGenerator: {
+        title: 'KI-Commit-Generator',
+        description:
+          'KI-gestützter Commit-Nachrichten-Generator auf Basis von React, TypeScript und Claude Haiku. Git-Diff einfügen und sofort eine Commit-Nachricht im Conventional-, Emoji- oder Kurzstil erhalten.',
+      },
     },
   },
   contact: {

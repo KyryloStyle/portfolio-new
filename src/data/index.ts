@@ -1,6 +1,7 @@
 import bankaFunkaImg from '@/assets/projects/Banka-Funka.jpg'
 import wrongTranslatorImg from '@/assets/projects/wrong-translator.jpg'
 import passwodinoImg from '@/assets/projects/passwodino.jpg'
+import aiCommitGeneratorImg from '@/assets/projects/ai-commit-generator.jpg'
 
 // Non-translatable data only.
 // All user-facing text lives in src/i18n/locales/.
@@ -18,7 +19,7 @@ export interface LanguageMeta {
 }
 
 export interface ProjectMeta {
-  key: 'bankaFunka' | 'wrongTranslator' | 'passwodino'
+  key: 'bankaFunka' | 'wrongTranslator' | 'passwodino' | 'aiCommitGenerator'
   image: string
   tags: string[]
   demoUrl: string
@@ -72,5 +73,12 @@ export const projectsMeta: ProjectMeta[] = [
     tags: ['Vue.js', 'JavaScript', 'Security'],
     demoUrl: 'https://www.passwordino.eu/',
     codeUrl: 'https://github.com/KyryloStyle/passwordino',
+  },
+  {
+    key: 'aiCommitGenerator',
+    image: aiCommitGeneratorImg,
+    tags: ['React', 'TypeScript', 'Claude AI'],
+    demoUrl: 'https://ai-commit-fb5dex6gq-kyrylo-style.vercel.app/',
+    codeUrl: 'https://github.com/KyryloStyle/AI-Commit-Generateor',
   },
 ]
